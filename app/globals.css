@@ -1,0 +1,186 @@
+@import "tailwindcss";
+
+:root {
+  --color-light-bg: #f5f0eb;
+  --color-light-text: #1a1f2e;
+  --color-dark-bg: #161b22;
+  --color-dark-text: #e6edf3;
+  --color-muted-light: #6b7280;
+  --color-muted-dark: #8b949e;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'JetBrains Mono', 'Courier New', monospace;
+  background-color: var(--color-light-bg);
+  color: var(--color-light-text);
+}
+
+html.dark body {
+  background-color: var(--color-dark-bg);
+  color: var(--color-dark-text);
+}
+
+h1 {
+  font-size: 2.25rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+h3 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+p {
+  line-height: 1.6;
+  font-size: 0.9375rem;
+}
+
+/* Terminal aesthetic */
+.notepad-container {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}
+
+.notepad-card {
+  border: 2px dashed rgb(209, 213, 219);
+  padding: 1.5rem;
+  border-radius: 0;
+  background-color: var(--color-light-bg);
+  color: var(--color-light-text);
+}
+
+html.dark .notepad-card {
+  border-color: rgb(48, 54, 61);
+  background-color: var(--color-dark-bg);
+  color: var(--color-dark-text);
+}
+
+.notepad-divider {
+  margin: 2rem 0;
+  border: none;
+  border-top: 1px dotted rgb(209, 213, 219);
+}
+
+html.dark .notepad-divider {
+  border-top-color: rgb(48, 54, 61);
+}
+
+.typewriter-text {
+  font-family: 'JetBrains Mono', 'Courier New', monospace;
+  letter-spacing: -0.02em;
+}
+
+.terminal-prefix {
+  color: var(--color-muted-light);
+}
+
+html.dark .terminal-prefix {
+  color: var(--color-muted-dark);
+}
+
+.terminal-comment {
+  color: var(--color-muted-light);
+  font-style: italic;
+}
+
+html.dark .terminal-comment {
+  color: var(--color-muted-dark);
+}
+
+.notepad-link {
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.notepad-link:hover {
+  color: var(--color-light-text);
+  border-bottom: 1px solid var(--color-light-text);
+}
+
+html.dark .notepad-link:hover {
+  color: var(--color-dark-text);
+  border-bottom: 1px solid var(--color-dark-text);
+}
+
+.demo-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border: 1px dotted rgb(209, 213, 219);
+  background: transparent;
+  color: var(--color-light-text);
+  font-family: 'JetBrains Mono', 'Courier New', monospace;
+  font-size: 0.875rem;
+  cursor: pointer;
+  text-decoration: none;
+  transition: none;
+}
+
+.demo-button:hover {
+  background: rgba(209, 213, 219, 0.1);
+  border-color: var(--color-light-text);
+}
+
+html.dark .demo-button {
+  border-color: rgb(48, 54, 61);
+  color: var(--color-dark-text);
+}
+
+html.dark .demo-button:hover {
+  background: rgba(233, 236, 239, 0.05);
+  border-color: var(--color-dark-text);
+}
+
+/* Cursor blink animation */
+@keyframes blink {
+  0%, 49% {
+    opacity: 1;
+  }
+  50%, 100% {
+    opacity: 0;
+  }
+}
+
+.cursor {
+  display: inline-block;
+  animation: blink 1s infinite;
+}
+
+/* Navigation border */
+.nav-border {
+  border-bottom: 1px dashed rgb(209, 213, 219);
+}
+
+html.dark .nav-border {
+  border-bottom-color: rgb(48, 54, 61);
+}
+
+.footer-border {
+  border-top: 1px dashed rgb(209, 213, 219);
+}
+
+html.dark .footer-border {
+  border-top-color: rgb(48, 54, 61);
+}
