@@ -1,114 +1,89 @@
-# Notepad-like Portfolio
+# Haseeb's Portfolio
 
-A minimalist, artistic portfolio website built with Next.js and Tailwind CSS. Features a notepad aesthetic with dark/light mode support.
+A notepad-aesthetic portfolio built with Next.js and Tailwind CSS. Monospace fonts, dashed borders, terminal-style syntax — minimal by design.
 
-## Design Language
+---
 
-- **Aesthetic**: Notepad-like, artistic, and minimal
-- **Typography**: Monospace fonts for a typewriter feel
-- **Elements**: Dashed borders, simple cards, clean spacing
-- **Modes**: Full dark and light mode support
+## Stack
 
-## Project Structure
+- **Framework** — Next.js 14
+- **Styling** — Tailwind CSS
+- **Language** — TypeScript
+- **Deployment** — Vercel
+
+---
+
+## Structure
 
 ```
 ├── app/
-│   ├── layout.tsx          # Root layout
-│   ├── page.tsx            # Main portfolio page
-│   └── globals.css         # Global styles
+│   ├── layout.tsx       # Root layout
+│   ├── page.tsx         # Main page (hero, projects, connect)
+│   └── globals.css      # Global styles + notepad theme
 ├── components/
-│   ├── Navigation.tsx      # Navigation bar
-│   ├── ThemeToggle.tsx     # Dark/light mode toggle
-│   ├── ProjectCard.tsx     # Project card component
-│   └── SocialLinks.tsx     # Social links section
-├── package.json
-├── next.config.js
+│   ├── Navigation.tsx   # Top nav with "projects" and "connect" links
+│   ├── ThemeToggle.tsx  # Dark/light mode toggle
+│   ├── ProjectCard.tsx  # Individual project card with visit button
+│   └── SocialLinks.tsx  # GitHub, LinkedIn, email section
 ├── tailwind.config.ts
-└── tsconfig.json
+└── next.config.js
 ```
 
-## Getting Started
+---
 
-### Installation
+## Running Locally
 
 ```bash
 npm install
-```
-
-### Development
-
-```bash
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) to view your portfolio.
+Open [http://localhost:3000](http://localhost:3000).
 
-### Customization
+---
 
-#### 1. Update Project Information
+## Projects
 
-Edit `app/page.tsx` and replace the placeholder values:
+Currently showcasing:
 
-- `[Project Name 1]`, `[Project Name 2]`, `[Project Name 3]` - Your project names
-- `[One-line description...]` - Project descriptions
-- Vercel links with your deployed project URLs
-- GitHub links with your repository URLs
+| Project | Description |
+|---|---|
+| Maps | Learn using mindmaps and AI |
+| Rethinking Prosperity | Exposing what GDP can't measure |
+| — | Third project slot (in progress) |
 
-#### 2. Update Social Links
+To add or update a project, edit the project list in `app/page.tsx` and update the name, description, and Vercel/GitHub URLs.
 
-In `app/page.tsx`, update the `SocialLinks` component with:
+---
 
-```tsx
-<SocialLinks
-  githubUrl="https://github.com/your-username"
-  linkedinUrl="https://linkedin.com/in/your-profile"
-  emailAddress="your-email@example.com"
-/>
-```
+## Connect
 
-#### 3. Styling Customization
+- **GitHub** — [github.com/HaseebUllahButt](https://github.com/HaseebUllahButt/)
+- **LinkedIn** — [linkedin.com/in/haseeb-ullah-a07381285](https://www.linkedin.com/in/haseeb-ullah-a07381285/)
+- **Email** — haseebullahbutt07@gmail.com
 
-Modify `tailwind.config.ts` to customize colors, fonts, and other design elements.
+---
 
-The `notepad` color scheme in Tailwind config includes:
-- `notepad-light`: Light theme background
-- `notepad-dark`: Dark theme background
-- `notepad-paper`: Card background
-- `notepad-accent`: Accent color
+## Design Notes
+
+The site uses a consistent terminal/notepad visual language:
+
+- `>` and `→` prefixes on headings and interactive elements
+- Monospace font throughout (`font-mono`)
+- Dashed borders on all cards
+- `// comments` used as subtext and captions
+- Light parchment background (`notepad-paper`) with a subtle warm tone
+
+Dark and light modes are both supported, with the preference saved to `localStorage`.
+
+---
 
 ## Deployment
 
-### Deploy to Vercel
-
-1. Push your code to GitHub
-2. Visit [vercel.com](https://vercel.com)
-3. Import your repository
-4. Deploy with one click
+Deployed on Vercel. To deploy your own fork:
 
 ```bash
 npm run build
-npm run start
 ```
 
-## Features
-
-✅ Dark/Light mode with localStorage persistence
-✅ Responsive design
-✅ Notepad aesthetic with dashed borders
-✅ Project showcase with Vercel and GitHub links
-✅ Social links section
-✅ Built with Next.js 14 and Tailwind CSS
-✅ TypeScript support
-✅ ESLint configuration
-
-## Make It Your Own
-
-1. Replace all `[placeholder]` text with your actual information
-2. Update the hero section text to introduce yourself
-3. Add your 3 Vercel project deployments
-4. Add your GitHub, LinkedIn, and email links
-5. Deploy to Vercel
-
-## License
-
-Feel free to use this template for your portfolio!
+Then push to GitHub and import the repo on [vercel.com](https://vercel.com).
