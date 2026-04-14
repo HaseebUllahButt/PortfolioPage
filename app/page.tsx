@@ -48,9 +48,9 @@ export default function Home() {
             />
 
             <ProjectCard
-              projectName="[Project Name 3]"
-              description="[One-line description of what this project does]"
-              demoLink="#"
+              projectName="Luna"
+              description="a journal which changes colors based on how you feel"
+              demoLink="https://chameleon-blue.vercel.app/"
             />
           </div>
         </section>
@@ -68,14 +68,6 @@ export default function Home() {
             linkedinUrl="https://www.linkedin.com/in/haseeb-ullah-a07301285/"
             emailAddress="haseebullahbutt07@gmail.com"
           />
-
-          <div className="notepad-card">
-            <p style={{ display: 'flex', flexDirection: 'column', gap: '0.25rem', fontSize: '0.875rem' }}>
-              <span className="terminal-comment">
-                // feel free to reach out for collaborations or inquiries
-              </span>
-            </p>
-          </div>
         </section>
       </main>
 
