@@ -1,89 +1,28 @@
-# Haseeb's Portfolio
+# Haseeb’s portfolio
 
-A notepad-aesthetic portfolio built with Next.js and Tailwind CSS. Monospace fonts, dashed borders, terminal-style syntax — minimal by design.
+[View the portfolio](https://portfolio-page-beta-seven.vercel.app/) · [GitHub](https://github.com/HaseebUllahButt)
 
----
+I built this site to share my projects on one page. It looks like a notepad, with dashed borders, short comments and a light or dark theme.
 
-## Stack
+![Portfolio home page with a short welcome and project cards](docs/preview.png)
 
-- **Framework** — Next.js 14
-- **Styling** — Tailwind CSS
-- **Language** — TypeScript
-- **Deployment** — Vercel
+## Try it
 
----
+Select **projects** to see Maps, Rethinking Prosperity and Luna. Switch the theme and reload the page to check your saved preference.
 
-## Structure
+## Run locally
 
-```
-├── app/
-│   ├── layout.tsx       # Root layout
-│   ├── page.tsx         # Main page (hero, projects, connect)
-│   └── globals.css      # Global styles + notepad theme
-├── components/
-│   ├── Navigation.tsx   # Top nav with "projects" and "connect" links
-│   ├── ThemeToggle.tsx  # Dark/light mode toggle
-│   ├── ProjectCard.tsx  # Individual project card with visit button
-│   └── SocialLinks.tsx  # GitHub, LinkedIn, email section
-├── tailwind.config.ts
-└── next.config.js
-```
-
----
-
-## Running Locally
+Use Node.js 22 and npm.
 
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000).
+Open [localhost:3000](http://localhost:3000). Run `npm run build` before you deploy to Vercel.
 
----
+## Edit the page
 
-## Projects
-
-Currently showcasing:
-
-| Project | Description |
-|---|---|
-| Maps | Learn using mindmaps and AI |
-| Rethinking Prosperity | Exposing what GDP can't measure |
-| — | Third project slot (in progress) |
-
-To add or update a project, edit the project list in `app/page.tsx` and update the name, description, and Vercel/GitHub URLs.
-
----
-
-## Connect
-
-- **GitHub** — [github.com/HaseebUllahButt](https://github.com/HaseebUllahButt/)
-- **LinkedIn** — [linkedin.com/in/haseeb-ullah-a07381285](https://www.linkedin.com/in/haseeb-ullah-a07381285/)
-- **Email** — haseebullahbutt07@gmail.com
-
----
-
-## Design Notes
-
-The site uses a consistent terminal/notepad visual language:
-
-- `>` and `→` prefixes on headings and interactive elements
-- Monospace font throughout (`font-mono`)
-- Dashed borders on all cards
-- `// comments` used as subtext and captions
-- Light parchment background (`notepad-paper`) with a subtle warm tone
-
-Dark and light modes are both supported, with the preference saved to `localStorage`.
-
----
-
-## Deployment
-
-Deployed on Vercel. To deploy your own fork:
-
-```bash
-npm run build
-```
-
-Then push to GitHub and import the repo on [vercel.com](https://vercel.com).
+- Update project names, links and contact details in [app/page.tsx](app/page.tsx).
+- Change the layout of each card in [ProjectCard.tsx](components/ProjectCard.tsx).
+- Adjust the paper colors and borders in [globals.css](app/globals.css).
